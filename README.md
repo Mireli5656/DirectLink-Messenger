@@ -48,3 +48,4 @@ Running the second command again returns `room_full`.
 - [ ] 3. WebSocket + WebRTC, connection status, reconnection
 - [ ] 4. End-to-end encryption, replay protection, delivery status
 - [ ] 5. Two-device testing guide (Android 11, different Wi-Fi networks)
+
