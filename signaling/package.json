@@ -1,0 +1,12 @@
+{
+  "name": "directlink-signaling",
+  "private": true,
+  "scripts": {
+    "check": "wrangler types && tsc --noEmit",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "wrangler": "^4.36.0"
+  }
+}
